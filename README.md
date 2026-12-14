@@ -17,7 +17,7 @@
 ## 📫 How to reach me
 
 - [Email : sakethphaneendra@gmail.com ](mailto:sakethphaneendra@gmail.com)
-- [LinkedIn : sakethphaneendra ]([https://www.linkedin.com/in/sakethphaneendra/](https://www.linkedin.com/in/sakethphaneendra-dev/))
+- [LinkedIn : sakethphaneendra ](https://www.linkedin.com/in/sakethphaneendra-dev/)
 - [Instagram : saketh_phaneendra_ ](https://www.instagram.com/saketh.irl/)
 - [Leetcode : saketh_phaneendra_ ](https://leetcode.com/u/saketh_phaneendra_/)
 
